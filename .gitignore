@@ -1,0 +1,67 @@
+# ===========================
+# LifeLink India — .gitignore
+# ===========================
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/out/
+frontend/build/
+
+# Python / Backend
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+backend/.venv/
+backend/venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# AI Services
+ai_services/__pycache__/
+ai_services/**/__pycache__/
+*.pkl
+*.faiss
+*.index
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Uploads (user data)
+backend/uploads/
+backend/media/
